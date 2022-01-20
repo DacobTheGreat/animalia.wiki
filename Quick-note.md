@@ -1,0 +1,1 @@
+Hey! If your reading this I would assume you have already picked the origin. If so: Great! If you are having issues though I would recommend heading over to #datapack-installation in the origins discord they are all great there and will definitely help install this. Thanks to everyone who gave ideas, inspiration or feedback for this pack. I couldn't have done it without you guys!
